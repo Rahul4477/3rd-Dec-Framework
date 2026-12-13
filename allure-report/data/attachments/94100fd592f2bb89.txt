@@ -1,0 +1,3 @@
+this is beforeEach hook
+[Function: message]
+afterEach hook
